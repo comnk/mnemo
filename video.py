@@ -4,3 +4,5 @@ from dataclasses import dataclass
 class Video:
     title: str
     video_id: str
+    thumbnail_url: str
+    status: str
