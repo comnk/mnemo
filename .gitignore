@@ -1,8 +1,12 @@
 __pycache__/
 
+.streamlit/
+
 .venv/
 *.pyc
 *.pyo
 *.pyd
 
 .env
+
+database.ini
